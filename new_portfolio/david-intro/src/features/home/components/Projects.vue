@@ -45,7 +45,10 @@ onMounted(() => emit("loaded"));
   <div class="portfolio-content">
     <section class="experience section" id="experience" aria-labelledby="experience-heading">
       <div class="experience-heading">
-        <h2 id="experience-heading">Where I’ve worked</h2>
+        <div>
+          <h2 id="experience-heading">Where I’ve worked</h2>
+          <p class="experience-tenure">5+ years of experience</p>
+        </div>
         <a class="experience-resume" href="https://drive.google.com/uc?export=download&amp;id=1HM_DuJbk0VqULfHWxfLZmTCnq0-YZDxd">Resume <span aria-hidden="true">↗</span></a>
       </div>
       <article class="job">
@@ -280,6 +283,7 @@ onMounted(() => emit("loaded"));
 .experience { background: var(--portfolio-navy); color: var(--portfolio-on-navy); --portfolio-glow: #ffd3a0; --portfolio-glow-shadow: rgb(255 211 160 / 20%); }
 .experience-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; margin-bottom: 30px; }
 .experience-heading h2 { margin-bottom: 0; }
+.experience-tenure { margin-top: 8px; color: #ffd3a0; font-weight: 700; }
 .experience .experience-resume { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 7px 14px; border: 1px solid #708297; border-radius: 6px; color: var(--portfolio-on-navy); text-decoration: none; font-weight: 800; }
 .experience .experience-resume:hover { color: var(--portfolio-glow); border-color: currentColor; }
 .experience-resume:focus-visible { outline: 2px solid var(--portfolio-glow); outline-offset: 3px; }

@@ -10,9 +10,7 @@ import { t } from "../../../i18n/utils/translate";
       <div class="hero-content-inner" id="hero-content-inner">
         <div class="hero-content-copys">
           <h1 class="hero-title">Adarsh<br />Srivastav</h1>
-          <Banner class="hero-banner" :copy="t('job-title')" v-if="!preloaderVisible" animated>
-            <p class="hero-tenure"><span aria-hidden="true"></span>5+ years of experience</p>
-          </Banner>
+          <Banner class="hero-banner" :copy="t('job-title')" v-if="!preloaderVisible" animated />
         </div>
       </div>
     </div>
@@ -92,28 +90,6 @@ import { t } from "../../../i18n/utils/translate";
       @include mixins.mq("xl") {
         font-size: var(--font-size-title-xxl);
       }
-    }
-  }
-
-  &-tenure {
-    position: relative;
-    z-index: 1;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: .55em;
-    margin-top: .2em;
-    color: #e5cfaf;
-    font-size: max(.625rem, .48em);
-    line-height: 1.35;
-    letter-spacing: .095em;
-    white-space: nowrap;
-
-    span {
-      width: 2em;
-      height: 1px;
-      background: currentColor;
-      opacity: .65;
     }
   }
 
