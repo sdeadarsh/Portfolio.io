@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Adarsh Srivastav built a PySpark exploratory data analysis pipeline for 26 million rows.">
+  <title>Exploratory Data Analysis — Adarsh Srivastav</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="shell nav" aria-label="Main navigation">
+    <a class="brand" href="../index.html"><span class="mark" aria-hidden="true">A<span>.</span></span> Adarsh Srivastav</a>
+    <a class="button button-small" href="../index.html#projects">Selected work ↗</a>
+  </nav></header>
+  <main class="shell case-page">
+    <p class="eyebrow">DATA ENGINEERING · ITURING.AI</p>
+    <h1>Exploratory data analysis<span class="name-dot">.</span></h1>
+    <p class="case-lede">A PySpark pipeline for computing overall and monthly statistics across more than 26 million rows and 25 features.</p>
+    <div class="case-outcome"><strong>1.5 min overall · 3 min monthly</strong><p>Reported runtimes for the exploratory analysis workflows on a dataset of 26M+ rows and 25+ features.</p></div>
+    <section class="case-section"><h2>My role</h2><p>I led the design and development of the EDA project, implemented the PySpark pipeline, and developed and deployed the Flask REST APIs.</p></section>
+    <section class="case-section"><h2>The problem</h2><p>The exploratory analysis workflow needed to compute statistics over a large dataset and make the results available in the product interface.</p></section>
+    <section class="case-section">
+      <h2>System flow</h2>
+      <ol class="case-flow">
+        <li><strong>PySpark pipeline</strong><span>Computes overall and monthly statistics.</span></li>
+        <li><strong>Flask REST API</strong><span>Connects the processing modules to the product.</span></li>
+        <li><strong>Product interface</strong><span>Consumes the results through the API.</span></li>
+      </ol>
+    </section>
+    <section class="case-section">
+      <h2>Design decision</h2>
+      <p>I separated large-scale computation from the product-facing API. PySpark handled the statistics while Flask exposed them to the interface. The design keeps those responsibilities clear and gives the team a contract between the two layers. It also means changes to the results have to be coordinated across that contract.</p>
+    </section>
+    <section class="case-section"><h2>Stack</h2><p class="stack">Python · PySpark · Flask · SQLAlchemy · REST</p></section>
+  </main>
+</body>
+</html>
