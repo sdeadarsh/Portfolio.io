@@ -11,7 +11,7 @@ npm run dev
 
 Vite serves the 3D portfolio on port 3000. Run `npm run build` to generate the deployable `dist` directory. Serve that directory over HTTP.
 
-For GitHub Pages, set the repository’s Pages source to **GitHub Actions**, then manually run **Deploy portfolio to GitHub Pages**. It publishes only the files produced in `dist`.
+See the [repository README](../../README.md#publish) for the current GitHub Pages publishing setup.
 
 The typing sound uses a short excerpt of [Keyboard Typing SFX by SoundReality](https://pixabay.com/sound-effects/film-special-effects-keyboard-typing-sfx-525007/), listed under the Pixabay Content License.
 
